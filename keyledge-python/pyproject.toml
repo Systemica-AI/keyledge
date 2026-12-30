@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keyledge-edge"
+version = "1.0.0"
+description = "Apache-2.0 Keyledge zero-egress release-evidence CLI, wire primitives, offline verifier, and stdio MCP server"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Keyledge Contributors" }]
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[project.optional-dependencies]
+worm = ["cryptography>=42.0"]
+
+[project.urls]
+Homepage = "https://keyledge.com"
+Documentation = "https://keyledge.com"
+
+[project.scripts]
+keyledge-verify = "keyledge_verify.cli:main"
+keyledge-passport = "keyledge_passport.cli:main"
+keyledge-mcp = "keyledge_mcp.server:main"
+
+[tool.setuptools]
+packages = ["keyledge_wire", "keyledge_sealer", "keyledge_verify", "keyledge_passport", "keyledge_mcp"]

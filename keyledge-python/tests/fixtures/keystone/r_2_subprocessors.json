@@ -1,0 +1,25 @@
+{
+  "schema": "keyledge-subprocessor-manifest/1",
+  "release_id": "rel_mapleshield_claims_v2_5_0",
+  "data_residency_policy": "canada_primary_us_failover",
+  "subprocessors": [
+    {
+      "name": "Azure OpenAI Service (Canada Central)",
+      "region": "canadacentral",
+      "role": "primary_llm_inference",
+      "zdr_enabled": true
+    },
+    {
+      "name": "Azure AI Document Intelligence (Canada East)",
+      "region": "canadaeast",
+      "role": "fnol_ocr_extraction",
+      "zdr_enabled": true
+    },
+    {
+      "name": "Azure OpenAI Service (East US 2 Failover)",
+      "region": "eastus2",
+      "role": "overflow_llm_inference_cross_border",
+      "zdr_enabled": true
+    }
+  ]
+}

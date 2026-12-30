@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/Keyledge.Wire/Keyledge.Wire.csproj" />
+  <Project Path="src/Keyledge.Sealer/Keyledge.Sealer.csproj" />
+  <Project Path="src/Keyledge.AgentFramework/Keyledge.AgentFramework.csproj" />
+  <Project Path="src/Keyledge.Verifier/Keyledge.Verifier.csproj" />
+  <Project Path="src/Keyledge.Verify.Cli/Keyledge.Verify.Cli.csproj" />
+  <Project Path="tests/Keyledge.Tests/Keyledge.Tests.csproj" />
+</Solution>

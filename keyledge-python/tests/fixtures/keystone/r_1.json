@@ -1,0 +1,20 @@
+{
+  "release_id": "rel_mapleshield_claims_v2_4_0",
+  "vendor_id": "vnd_mapleshield_ca_fictional",
+  "product_id": "prod_claims_triage_agent",
+  "model_digest": "sha256:1cf2f1304c4b2720d0b0a6692c7056d4654dfe07e65d93e320f552aeb62998e2",
+  "prompt_digest": "hmac256:6404554c9b82f5744b5cb8f595ee0c0bc13aa6b249215e6c2b33709439a0adba",
+  "tool_manifest_sha256": "sha256:15f11f4e6acadcca46ba79ae059187d38c26af1224731ff85064b536035b1c41",
+  "eval_report_sha256": "sha256:71aecea8ed1138d7fd04046f2e24d650bfc92a1bcf057fdc9adf1add843319e1",
+  "sbom_cyclonedx_sha256": "sha256:cbe218636c93a5276c4888a63faea84117bdc8e8c8d25f7e88cd373b90ba76dd",
+  "processing_regions": [
+    "canadacentral",
+    "canadaeast"
+  ],
+  "subprocessor_manifest_sha256": "sha256:87fe8685dac180c9b6f676417271b1a3c8aaed1adbe7b56324de38da45188fa8",
+  "invalidates_passports": [],
+  "affected_baseline_ids": [
+    "bsl_laurentian_claims_2027q1",
+    "bsl_northstar_pc_2027q1"
+  ]
+}

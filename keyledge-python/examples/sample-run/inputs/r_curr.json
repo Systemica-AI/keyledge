@@ -1,0 +1,41 @@
+{
+  "affected_baseline_ids": [
+    "bsl_ca_fi_credit_01"
+  ],
+  "approval_jws_sha256": "",
+  "base_model_id": "ca-fin-llm-70b-instruct-2026-12",
+  "change_summary_en": "Upgrades base model checkpoint, revises underwriting prompt and safety guardrails, updates sub-processor list, and introduces an unapproved US failover region pending validation review.",
+  "change_summary_fr": "Met à niveau le point de contrôle du modèle de base, révise l'invite de souscription et les garde-fous, met à jour la liste des sous-traitants et ajoute une région de bascule aux États-Unis en attente de validation.",
+  "change_ticket_ref": "CHG-2026-0412",
+  "eval_report_sha256": "sha256:9fa1a41048a9576d03636e2ffb7ac7d1ca57a4b4652d8ab91fea0b1b158bb936",
+  "eval_suite_passed": true,
+  "guardrail_policy_sha256": "sha256:d15d6ef66a5bbf5bfe7c85fb05639d84db1ed6ce5f7f409da269f2044d009b4b",
+  "human_oversight_mode": "ENFORCED_HITL",
+  "human_oversight_policy_sha256": "sha256:d0912548d661a740a8df3c3bd9cb3d4bb4263bd959bdbd9c92b2aab1ee42b218",
+  "independent_validation_signoff": false,
+  "inference_runtime_digest": "sha256:9f8f8c3e75c711b4207223f74be4a670c5c95b28bd78496d399131efe8b32380",
+  "invalidates_passports": [
+    "psp_boreal_v2_3_0"
+  ],
+  "model_digest": "sha256:310ca6e87463b9a2cd598db02bd67ddea89ed935ff28da75de051fa106573f65",
+  "processing_regions": [
+    "ca-azure-central",
+    "ca-gcp-montreal",
+    "us-east-1"
+  ],
+  "product_id": "prod_credit_assist",
+  "prompt_digest": "sha256:e20d2b5c2e0e38c5aea0e13c930a289544adf5c1cbf4e72763b663d13def0a61",
+  "red_team_attested": true,
+  "release_id": "rel_credit_assist_v2_4_0",
+  "release_version": "2.4.0",
+  "released_at": "2026-12-20T16:30:00Z",
+  "retrieval_corpus_sha256": "sha256:64566b3417f67a58cb247b2a3d3c6d90257642721427d0b6ef8f310337da88cd",
+  "rollback_posture_sha256": "sha256:c845f7592ca9e0d7575dd8d7de5405a90af8b230c7a2c0643bc1cf03d543617a",
+  "rollback_rto_minutes": 15,
+  "rollback_tested": true,
+  "sbom_cyclonedx_sha256": "sha256:927c5e8763a2db49ca9fd608df399e1cf0e15d91846b9b7b9440606dbcc103d2",
+  "schema": "keyledge-release-manifest/1",
+  "subprocessor_manifest_sha256": "sha256:3a4c1afe72be6ec188e8d745998510901365ff4769194fb024cdf9b239946d40",
+  "tool_manifest_sha256": "sha256:46b4f3669d2813509ffb2c8d221fe21a4096963cfe88a673ab6b0f59460ff789",
+  "vendor_id": "vnd_boreal_fin_ai"
+}

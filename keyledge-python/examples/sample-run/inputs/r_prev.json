@@ -1,0 +1,38 @@
+{
+  "affected_baseline_ids": [
+    "bsl_ca_fi_credit_01"
+  ],
+  "approval_jws_sha256": "sha256:e170ce0cc289f309fe5eb35ec0645be524f9bde36d59e40ef50c8ee61fdecac5",
+  "base_model_id": "ca-fin-llm-70b-instruct-2026-06",
+  "change_summary_en": "Baseline approved commercial credit underwriting assistant release operating strictly in Canadian cloud regions.",
+  "change_summary_fr": "Version de référence approuvée de l'assistant de souscription de crédit commercial exploitée exclusivement dans des régions infonuagiques canadiennes.",
+  "change_ticket_ref": "CHG-2026-0318",
+  "eval_report_sha256": "sha256:00007fae4290be7cf6fb087cd467f2e1173f18d64f52b3b0a87f104aaa19d8ff",
+  "eval_suite_passed": true,
+  "guardrail_policy_sha256": "sha256:3733db8942a83072c9938242092464077191c67437cf3fe712d2f13d8d751c72",
+  "human_oversight_mode": "ENFORCED_HITL",
+  "human_oversight_policy_sha256": "sha256:d0912548d661a740a8df3c3bd9cb3d4bb4263bd959bdbd9c92b2aab1ee42b218",
+  "independent_validation_signoff": true,
+  "inference_runtime_digest": "sha256:c6866572ef0702664e8b6495d2c2d743c571c03964909e5e43c1f09f5f68bffe",
+  "invalidates_passports": [],
+  "model_digest": "sha256:d7de9bcb4cfdb69b26f43708c9a81701a1d712ef6b796d11ea4477812982c95f",
+  "processing_regions": [
+    "ca-azure-central",
+    "ca-gcp-montreal"
+  ],
+  "product_id": "prod_credit_assist",
+  "prompt_digest": "sha256:807a8fb23de211656364fadb76e5cab75f9d4fb1f8b087a18cfdc50ebc3c11f6",
+  "red_team_attested": true,
+  "release_id": "rel_credit_assist_v2_3_0",
+  "release_version": "2.3.0",
+  "released_at": "2026-09-15T14:00:00Z",
+  "retrieval_corpus_sha256": "sha256:64566b3417f67a58cb247b2a3d3c6d90257642721427d0b6ef8f310337da88cd",
+  "rollback_posture_sha256": "sha256:c845f7592ca9e0d7575dd8d7de5405a90af8b230c7a2c0643bc1cf03d543617a",
+  "rollback_rto_minutes": 15,
+  "rollback_tested": true,
+  "sbom_cyclonedx_sha256": "sha256:e23dc9eafa6ce6f1bd79b180f36dc89508c42f588c1bf4f27dd40287dd40578a",
+  "schema": "keyledge-release-manifest/1",
+  "subprocessor_manifest_sha256": "sha256:62cf7c34adc28a32bfa2fbc54cd6ab117e52c99d1440351ccc41b20d280a4a45",
+  "tool_manifest_sha256": "sha256:46b4f3669d2813509ffb2c8d221fe21a4096963cfe88a673ab6b0f59460ff789",
+  "vendor_id": "vnd_boreal_fin_ai"
+}

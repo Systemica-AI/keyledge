@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyledge Supplier Release-Evidence Dossier / Dossier de preuves de version fournisseur Keyledge — psp_d9e3d27e0f0b5ff4</title>
+<style>
+@page { size: letter; margin: 14mm 14mm 16mm 14mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #FAF9F6; color: #111827; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; line-height: 1.45; }
+.page { max-width: 980px; margin: 0 auto; padding: 24px 28px 36px 28px; background: #FAF9F6; }
+header { border-bottom: 2px solid #1B365D; padding-bottom: 12px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.brand { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #1B365D; }
+h1 { margin: 4px 0 2px 0; font-size: 20px; font-weight: 700; color: #1B365D; }
+.subtitle { margin: 0; font-size: 12px; color: #374151; }
+.meta-right { text-align: right; font-size: 11px; color: #374151; font-variant-numeric: tabular-nums; }
+.stamp-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
+.notice { background: #FFFFFF; border: 1px solid #CBD5E1; border-left: 3px solid #1B365D; padding: 10px 12px; margin-bottom: 16px; font-size: 11.2px; color: #1F2937; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+.kpi { border: 1px solid #CBD5E1; background: #FFFFFF; padding: 10px 12px; }
+.kpi-label { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: #4B5563; margin-bottom: 4px; }
+.kpi-value { font-size: 17px; font-weight: 700; color: #111827; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: 11px; color: #4B5563; margin-top: 3px; }
+section { margin-bottom: 20px; page-break-inside: avoid; }
+h2 { font-size: 14px; font-weight: 700; color: #1B365D; margin: 0 0 8px 0; padding-bottom: 4px; border-bottom: 1px solid #1B365D; }
+h3 { font-size: 12.5px; font-weight: 700; color: #1B365D; margin: 10px 0 6px 0; }
+.bilingual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.panel { border: 1px solid #CBD5E1; background: #FFFFFF; padding: 10px 12px; }
+.lang-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; padding: 1px 5px; border: 1px solid #1B365D; background: #F1F5F9; color: #1B365D; margin-bottom: 6px; }
+dl { margin: 0; display: grid; grid-template-columns: 170px 1fr; gap: 4px 10px; font-size: 12px; }
+dt { color: #374151; font-weight: 600; }
+dd { margin: 0; color: #111827; word-break: break-word; font-variant-numeric: tabular-nums; }
+table { width: 100%; border-collapse: collapse; font-size: 11.5px; font-variant-numeric: tabular-nums; background: #FFFFFF; }
+th, td { border: 1px solid #CBD5E1; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #EEF2F7; color: #1B365D; font-weight: 700; font-size: 11px; }
+tr.changed-row td { background: #FFFBEB; }
+.mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 10.5px; word-break: break-all; }
+.badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 6px; border: 1px solid transparent; letter-spacing: 0.03em; white-space: nowrap; }
+.badge-crit { background: #FEF2F2; color: #991B1B; border-color: #FECACA; }
+.badge-warn { background: #FFFBEB; color: #92400E; border-color: #FDE68A; }
+.badge-ok { background: #F0FDF4; color: #166534; border-color: #BBF7D0; }
+.badge-navy { background: #EEF2F7; color: #1B365D; border-color: #CBD5E1; }
+pre { background: #FFFFFF; border: 1px solid #CBD5E1; padding: 9px 11px; font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; overflow-x: auto; margin: 6px 0 0 0; white-space: pre-wrap; word-break: break-all; color: #111827; }
+.signoff-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+.signoff-cell { border: 1px solid #CBD5E1; background: #FAF9F6; padding: 10px; font-size: 11px; min-height: 54px; }
+.signoff-label { font-weight: 700; color: #1B365D; margin-bottom: 18px; }
+.signoff-line { border-top: 1px dashed #94A3B8; padding-top: 4px; color: #4B5563; font-size: 10px; }
+.legal-footer { border: 1px solid #CBD5E1; border-top: 2px solid #1B365D; background: #FFFFFF; padding: 12px 14px; margin-top: 18px; font-size: 10.8px; line-height: 1.48; color: #1F2937; }
+.legal-footer p { margin: 0 0 8px 0; }
+.legal-footer p:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid #CBD5E1; margin-top: 16px; padding-top: 8px; font-size: 10.5px; color: #4B5563; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 720px) { .kpi-grid, .bilingual-grid, .signoff-grid { grid-template-columns: 1fr; } }
+@media print { html, body, .page { background: #FFFFFF; } .page { padding: 0; max-width: none; } section { page-break-inside: auto; } tr { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <div class="brand">KEYLEDGE (SYSTEMICA) &middot; SUPPLIER RELEASE-EVIDENCE PASSPORT (v1.0-OFFLINE)</div>
+      <h1>Keyledge Supplier Release-Evidence Dossier / Dossier de preuves de version fournisseur Keyledge</h1>
+      <p class="subtitle">Boreal Financial AI Technologies Inc. &middot; Boreal Credit Assist &middot; v2.3.0 &rarr; v2.4.0</p>
+    </div>
+    <div class="meta-right">
+      <div><strong>Passport ID:</strong> <span class="mono">psp_d9e3d27e0f0b5ff4</span></div>
+      <div><strong>Generated (UTC):</strong> 2026-12-20T16:30:00Z</div>
+      <div><strong>Jurisdiction:</strong> CA-FED-QC</div>
+    </div>
+  </header>
+  
+    <div class="stamp-bar">
+      <span class="badge badge-crit">REVIEW_REQUIRED / RÉVISION REQUISE</span>
+      <span class="badge badge-ok">ZERO-EGRESS VERIFIED · 0 plaintext bytes transmitted</span>
+      <span class="badge badge-navy">keyledge-bundle/1 · merkle_tree_size=4 · merkle_root=996e0271cb1d79fc...</span>
+    </div>
+    
+  
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">Readiness Score / Indice</div>
+        <div class="kpi-value">35 / 100</div>
+        <div class="kpi-sub"><span class="badge badge-crit">Evidence Condition Unresolved</span></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Drift Verdict / Dérive</div>
+        <div class="kpi-value">REVIEW_REQUIRED</div>
+        <div class="kpi-sub"><span class="badge badge-crit">CRITICAL</span> &middot; 8/12</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Unresolved / Non résolues</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub"><span class="badge badge-crit">OUTSIDE_ALLOWED_REGIONS</span></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Bundle & Egress / Intégrité</div>
+        <div class="kpi-value">PASS</div>
+        <div class="kpi-sub">14/14 checks &middot; 0 leaks</div>
+      </div>
+    </div>
+    
+  <section><h2>1. Executive Summary / Sommaire exécutif</h2><div class="bilingual-grid">
+    <div class="panel">
+      <span class="lang-tag">ENGLISH (CA)</span>
+      <dl>
+        <dt>Supplier / Product</dt><dd>Boreal Financial AI Technologies Inc. &mdash; Boreal Credit Assist (<span class="mono">prod_credit_assist</span>)</dd>
+        <dt>Release Transition</dt><dd><span class="mono">rel_credit_assist_v2_3_0</span> (v2.3.0) &rarr; <span class="mono">rel_credit_assist_v2_4_0</span> (v2.4.0)</dd>
+        <dt>Baseline &amp; Passport</dt><dd><span class="mono">bsl_ca_fi_credit_01</span> &middot; <span class="mono">psp_boreal_v2_3_0</span> &middot; CHG-2026-0412</dd>
+        <dt>Base Model ID</dt><dd><span class="mono">ca-fin-llm-70b-instruct-2026-12</span></dd>
+        <dt>Risk Rating / Category</dt><dd>HIGH &middot; CREDIT_DECISION_SUPPORT_LLM</dd>
+        <dt>Governance Roles</dt><dd>Owner: VP Model Risk Management; Validation: Independent Model Validation Group</dd>
+        <dt>Regulatory Calendar</dt><dd>AMF TPRM: 2027-04-01 &middot; OSFI E-23 &amp; AMF AI: 2027-05-01</dd>
+        <dt>Change Summary</dt><dd>Upgrades base model checkpoint, revises underwriting prompt and safety guardrails, updates sub-processor list, and introduces an unapproved US failover region pending validation review.</dd>
+      </dl>
+    </div>
+    
+    <div class="panel">
+      <span class="lang-tag">FRANÇAIS (CANADA)</span>
+      <dl>
+        <dt>Fournisseur / Produit</dt><dd>Boreal Financial AI Technologies Inc. &mdash; Boreal Credit Assist (<span class="mono">prod_credit_assist</span>)</dd>
+        <dt>Transition de version</dt><dd><span class="mono">rel_credit_assist_v2_3_0</span> (v2.3.0) &rarr; <span class="mono">rel_credit_assist_v2_4_0</span> (v2.4.0)</dd>
+        <dt>Référence et passeport</dt><dd><span class="mono">bsl_ca_fi_credit_01</span> &middot; <span class="mono">psp_boreal_v2_3_0</span> &middot; CHG-2026-0412</dd>
+        <dt>Modèle de base</dt><dd><span class="mono">ca-fin-llm-70b-instruct-2026-12</span></dd>
+        <dt>Risque / Catégorie</dt><dd>HIGH &middot; CREDIT_DECISION_SUPPORT_LLM</dd>
+        <dt>Rôles de gouvernance</dt><dd>Propriétaire : VP Model Risk Management ; Validation : Independent Model Validation Group</dd>
+        <dt>Échéances réglementaires</dt><dd>AMF TPRM : 2027-04-01 &middot; BSIF E-23 et AMF IA : 2027-05-01</dd>
+        <dt>Résumé des changements</dt><dd>Met à niveau le point de contrôle du modèle de base, révise l&#x27;invite de souscription et les garde-fous, met à jour la liste des sous-traitants et ajoute une région de bascule aux États-Unis en attente de validation.</dd>
+      </dl>
+    </div>
+    </div></section>
+  <section><h2>2. Evidence Readiness Score & Unresolved Evidence Conditions / Indice de préparation et conditions de preuve non résolues</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Status / Statut</th>
+              <th>Pts</th>
+              <th>Condition Detail / Détail</th>
+              <th>Required Remediation / Remédiation</th>
+              <th>Mapping / Référence</th>
+            </tr>
+          </thead>
+          <tbody><tr><td class="mono">EC-01<br><span class="badge badge-crit">CRITICAL</span></td><td><div><span class="badge badge-crit">Evidence Condition Unresolved</span></div><div style="margin-top:3px;"><span class="badge badge-crit">Condition de preuve non résolue</span></div></td><td>-25</td><td><strong>Material Change Pending Independent Validation Signoff</strong><br>Classifier returned REVIEW_REQUIRED (GUARDRAIL_POLICY_CHANGED, MODEL_DIGEST_CHANGED, PASSPORT_INVALIDATED, PROCESSING_REGIONS_CHANGED, SUBPROCESSOR_MANIFEST_CHANGED) without attested independent validation signoff and approval_jws_sha256.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;"><strong>Changement matériel en attente de validation indépendante</strong><br>Le classificateur a retourné RÉVISION REQUISE (GUARDRAIL_POLICY_CHANGED, MODEL_DIGEST_CHANGED, PASSPORT_INVALIDATED, PROCESSING_REGIONS_CHANGED, SUBPROCESSOR_MANIFEST_CHANGED) sans signature de validation indépendante ni empreinte approval_jws_sha256.</td><td>Obtain 2nd-line Model Risk Management signoff, record approval_jws_sha256, and re-run keyledge-passport diff.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;">Obtenir l&#x27;approbation de la gestion des risques de modèle (2e ligne), consigner approval_jws_sha256 et relancer keyledge-passport diff.</td><td>OSFI E-23 (2027-05-01) Principles 3.5-3.6 / AMF IA (2027-05-01)</td></tr><tr><td class="mono">EC-02<br><span class="badge badge-crit">CRITICAL</span></td><td><div><span class="badge badge-crit">Evidence Condition Unresolved</span></div><div style="margin-top:3px;"><span class="badge badge-crit">Condition de preuve non résolue</span></div></td><td>-20</td><td><strong>Processing Regions Outside Approved Residency Perimeter</strong><br>Candidate release declares region(s) [us-east-1] outside allowed perimeter [ca-azure-central, ca-gcp-montreal].<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;"><strong>Régions de traitement hors du périmètre de résidence autorisé</strong><br>La version candidate déclare la ou les régions [us-east-1] hors du périmètre autorisé [ca-azure-central, ca-gcp-montreal].</td><td>Remove non-approved regions from deployment configuration or execute formal cross-border privacy/residency transfer assessment before promotion.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;">Retirer les régions non autorisées de la configuration ou effectuer une évaluation des facteurs relatifs à la vie privée (EFVP) avant la mise en production.</td><td>OSFI B-10 / AMF TPRM (2027-04-01) / Quebec Law 25</td></tr><tr><td class="mono">EC-06<br><span class="badge badge-crit">HIGH</span></td><td><div><span class="badge badge-crit">Evidence Condition Unresolved</span></div><div style="margin-top:3px;"><span class="badge badge-crit">Condition de preuve non résolue</span></div></td><td>-10</td><td><strong>Third-Party Sub-Processor or Tool Surface Drift Unreviewed</strong><br>Sub-processor or tool manifest digest changed without independent third-party risk signoff.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;"><strong>Dérive des sous-traitants tiers ou de la surface d&#x27;outils non révisée</strong><br>L&#x27;empreinte du manifeste des sous-traitants ou des outils a changé sans approbation indépendante du risque tiers.</td><td>Complete OSFI B-10 / AMF TPRM (2027-04-01) third-party due diligence for the updated sub-processor or tool manifest.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;">Effectuer la diligence raisonnable tiers (BSIF B-10 / AMF TPRM 2027-04-01) pour le manifeste de sous-traitants ou d&#x27;outils mis à jour.</td><td>OSFI B-10 / AMF TPRM (2027-04-01)</td></tr><tr><td class="mono">EC-09<br><span class="badge badge-crit">HIGH</span></td><td><div><span class="badge badge-crit">Evidence Condition Unresolved</span></div><div style="margin-top:3px;"><span class="badge badge-crit">Condition de preuve non résolue</span></div></td><td>-10</td><td><strong>Prior Baseline Passport Invalidated Without Re-Attestation</strong><br>Candidate release invalidates baseline passport &#x27;psp_boreal_v2_3_0&#x27; with no replacement approval_jws_sha256.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;"><strong>Passeport de référence antérieur invalidé sans réattestation</strong><br>La version candidate invalide le passeport de référence &#x27;psp_boreal_v2_3_0&#x27; sans empreinte d&#x27;approbation de remplacement.</td><td>Issue a re-validated baseline passport after MRM review and bind the replacement approval_jws_sha256.<hr style="border:0;border-top:1px solid #e2e8f0;margin:5px 0;">Émettre un passeport de référence revalidé après revue MRM et lier l&#x27;empreinte approval_jws_sha256 correspondante.</td><td>Keyledge Passport Continuity / OSFI E-23</td></tr></tbody>
+        </table>
+        </section>
+  <section><h2>3. 12-Field OSFI E-23 / AMF Drift Matrix / Matrice de dérive à 12 champs (BSIF E-23 / AMF)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Field / Champ</th>
+          <th>Previous / Précédent (v2.3.0)</th>
+          <th>Current / Actuel (v2.4.0)</th>
+          <th>Materiality / Matérialité</th>
+          <th>OSFI E-23 / AMF Mapping</th>
+        </tr>
+      </thead>
+      <tbody><tr class="changed-row"><td>1</td><td><strong>Base Model / Weights Checkpoint Digest</strong><br><span>Empreinte du modèle de base et des poids</span><div class="mono" style="color:#4B5563;">model_digest</div></td><td class="mono" title="sha256:d7de9bcb4cfdb69b26f43708c9a81701a1d712ef6b796d11ea4477812982c95f">sha256:d7de9bcb4cfd...82c95f</td><td class="mono" title="sha256:310ca6e87463b9a2cd598db02bd67ddea89ed935ff28da75de051fa106573f65">sha256:310ca6e87463...573f65</td><td><span class="badge badge-crit">CRITICAL</span><div class="mono" style="margin-top:3px;">MODEL_DIGEST_CHANGED</div></td><td>OSFI E-23 (2027-05-01) Principles 3.5-3.6 (Zero-Grace Vendor Change)<br>AMF IA (2027-05-01) — Inventaire et changements matériels</td></tr><tr class="changed-row"><td>2</td><td><strong>System Prompt / Policy Template Digest</strong><br><span>Empreinte de l&#x27;invite système et des directives</span><div class="mono" style="color:#4B5563;">prompt_digest</div></td><td class="mono" title="sha256:807a8fb23de211656364fadb76e5cab75f9d4fb1f8b087a18cfdc50ebc3c11f6">sha256:807a8fb23de2...3c11f6</td><td class="mono" title="sha256:e20d2b5c2e0e38c5aea0e13c930a289544adf5c1cbf4e72763b663d13def0a61">sha256:e20d2b5c2e0e...ef0a61</td><td><span class="badge badge-warn">MATERIAL</span><div class="mono" style="margin-top:3px;">BASELINE_PROMPT_CHANGED_WITH_EVAL</div></td><td>OSFI E-23 (2027-05-01) §3.2 (Model Configuration &amp; Logic)<br>AMF IA (2027-05-01) — Cohérence des directives et logique</td></tr><tr><td>3</td><td><strong>Tool / Function-Calling Surface Manifest</strong><br><span>Manifeste des outils et permissions d&#x27;exécution</span><div class="mono" style="color:#4B5563;">tool_manifest_sha256</div></td><td class="mono" title="sha256:46b4f3669d2813509ffb2c8d221fe21a4096963cfe88a673ab6b0f59460ff789">sha256:46b4f3669d28...0ff789</td><td class="mono" title="sha256:46b4f3669d2813509ffb2c8d221fe21a4096963cfe88a673ab6b0f59460ff789">sha256:46b4f3669d28...0ff789</td><td><span class="badge badge-ok">NONE</span><div class="mono" style="margin-top:3px;">UNCHANGED</div></td><td>OSFI E-23 &amp; Agentic Controls / FINRA F1-F2 Boundary Review<br>AMF TPRM (2027-04-01) &amp; IA — Permissions des outils</td></tr><tr><td>4</td><td><strong>Retrieval / Index Corpus Digest</strong><br><span>Empreinte du corpus de récupération (RAG)</span><div class="mono" style="color:#4B5563;">retrieval_corpus_sha256</div></td><td class="mono" title="sha256:64566b3417f67a58cb247b2a3d3c6d90257642721427d0b6ef8f310337da88cd">sha256:64566b3417f6...da88cd</td><td class="mono" title="sha256:64566b3417f67a58cb247b2a3d3c6d90257642721427d0b6ef8f310337da88cd">sha256:64566b3417f6...da88cd</td><td><span class="badge badge-ok">NONE</span><div class="mono" style="margin-top:3px;">UNCHANGED</div></td><td>OSFI E-23 §3.1 (Data Inputs &amp; Provenance)<br>AMF IA (2027-05-01) — Qualité et traçabilité des données</td></tr><tr class="changed-row"><td>5</td><td><strong>Guardrail / Safety Policy Digest</strong><br><span>Empreinte de la politique de garde-fous et sécurité</span><div class="mono" style="color:#4B5563;">guardrail_policy_sha256</div></td><td class="mono" title="sha256:3733db8942a83072c9938242092464077191c67437cf3fe712d2f13d8d751c72">sha256:3733db8942a8...751c72</td><td class="mono" title="sha256:d15d6ef66a5bbf5bfe7c85fb05639d84db1ed6ce5f7f409da269f2044d009b4b">sha256:d15d6ef66a5b...009b4b</td><td><span class="badge badge-crit">CRITICAL</span><div class="mono" style="margin-top:3px;">GUARDRAIL_POLICY_CHANGED</div></td><td>OSFI E-23 §3.3 (Controls &amp; Limitations)<br>AMF IA (2027-05-01) — Maîtrise des risques et limites d&#x27;usage</td></tr><tr class="changed-row"><td>6</td><td><strong>Evaluation &amp; Benchmark Report Digest</strong><br><span>Empreinte du rapport d&#x27;évaluation et bancs d&#x27;essai</span><div class="mono" style="color:#4B5563;">eval_report_sha256</div></td><td class="mono" title="sha256:00007fae4290be7cf6fb087cd467f2e1173f18d64f52b3b0a87f104aaa19d8ff">sha256:00007fae4290...19d8ff</td><td class="mono" title="sha256:9fa1a41048a9576d03636e2ffb7ac7d1ca57a4b4652d8ab91fea0b1b158bb936">sha256:9fa1a41048a9...8bb936</td><td><span class="badge badge-warn">MINOR</span><div class="mono" style="margin-top:3px;">BASELINE_EVAL_UPDATED</div></td><td>OSFI E-23 §3.3 (Independent Validation &amp; Testing)<br>AMF IA (2027-05-01) — Validation indépendante et performance</td></tr><tr class="changed-row"><td>7</td><td><strong>CycloneDX SBOM &amp; Dependency Digest</strong><br><span>Nomenclature logicielle CycloneDX (SBOM)</span><div class="mono" style="color:#4B5563;">sbom_cyclonedx_sha256</div></td><td class="mono" title="sha256:e23dc9eafa6ce6f1bd79b180f36dc89508c42f588c1bf4f27dd40287dd40578a">sha256:e23dc9eafa6c...40578a</td><td class="mono" title="sha256:927c5e8763a2db49ca9fd608df399e1cf0e15d91846b9b7b9440606dbcc103d2">sha256:927c5e8763a2...c103d2</td><td><span class="badge badge-warn">MINOR</span><div class="mono" style="margin-top:3px;">BASELINE_SBOM_CHANGED</div></td><td>OSFI B-10 &amp; B-13 (Technology &amp; Supply Chain)<br>AMF TPRM (2027-04-01) — Chaîne d&#x27;approvisionnement logicielle</td></tr><tr class="changed-row"><td>8</td><td><strong>Inference Runtime &amp; Decoding Parameters</strong><br><span>Environnement d&#x27;inférence et paramètres de décodage</span><div class="mono" style="color:#4B5563;">inference_runtime_digest</div></td><td class="mono" title="sha256:c6866572ef0702664e8b6495d2c2d743c571c03964909e5e43c1f09f5f68bffe">sha256:c6866572ef07...68bffe</td><td class="mono" title="sha256:9f8f8c3e75c711b4207223f74be4a670c5c95b28bd78496d399131efe8b32380">sha256:9f8f8c3e75c7...b32380</td><td><span class="badge badge-warn">MATERIAL</span><div class="mono" style="margin-top:3px;">BASELINE_INFERENCE_RUNTIME_CHANGED</div></td><td>OSFI E-23 §3.2 (Implementation &amp; Execution)<br>AMF IA (2027-05-01) — Intégrité d&#x27;implantation en production</td></tr><tr class="changed-row"><td>9</td><td><strong>Data Residency &amp; Processing Regions</strong><br><span>Résidence des données et régions de traitement</span><div class="mono" style="color:#4B5563;">processing_regions</div></td><td class="mono" title="ca-azure-central, ca-gcp-montreal">ca-azure-central, ca-gcp-montreal</td><td class="mono" title="ca-azure-central, ca-gcp-montreal, us-east-1">ca-azure-central, ca-gcp-montreal, us-east-1</td><td><span class="badge badge-crit">CRITICAL</span><div class="mono" style="margin-top:3px;">PROCESSING_REGIONS_CHANGED</div></td><td>OSFI B-10 (Location of Data &amp; Cross-Border Risk)<br>AMF TPRM (2027-04-01) &amp; Loi 25 Québec — Transfert hors Québec (EFVP)</td></tr><tr class="changed-row"><td>10</td><td><strong>Third-Party Sub-Processors Manifest</strong><br><span>Manifeste des sous-traitants tiers</span><div class="mono" style="color:#4B5563;">subprocessor_manifest_sha256</div></td><td class="mono" title="sha256:62cf7c34adc28a32bfa2fbc54cd6ab117e52c99d1440351ccc41b20d280a4a45">sha256:62cf7c34adc2...0a4a45</td><td class="mono" title="sha256:3a4c1afe72be6ec188e8d745998510901365ff4769194fb024cdf9b239946d40">sha256:3a4c1afe72be...946d40</td><td><span class="badge badge-crit">CRITICAL</span><div class="mono" style="margin-top:3px;">SUBPROCESSOR_MANIFEST_CHANGED</div></td><td>OSFI B-10 (Subcontracting &amp; Fourth-Party Risk)<br>AMF TPRM (2027-04-01) — Impartition et chaîne de sous-traitance</td></tr><tr><td>11</td><td><strong>Rollback / Kill-Switch Containment Posture</strong><br><span>Posture de retour arrière et d&#x27;arrêt d&#x27;urgence</span><div class="mono" style="color:#4B5563;">rollback_posture_sha256</div></td><td class="mono" title="sha256:c845f7592ca9e0d7575dd8d7de5405a90af8b230c7a2c0643bc1cf03d543617a">sha256:c845f7592ca9...43617a</td><td class="mono" title="sha256:c845f7592ca9e0d7575dd8d7de5405a90af8b230c7a2c0643bc1cf03d543617a">sha256:c845f7592ca9...43617a</td><td><span class="badge badge-ok">NONE</span><div class="mono" style="margin-top:3px;">UNCHANGED</div></td><td>OSFI E-23 &amp; E-21 (Operational Resilience)<br>AMF TPRM (2027-04-01) — Continuité opérationnelle et confinement</td></tr><tr><td>12</td><td><strong>Human-Oversight &amp; Escalation Controls</strong><br><span>Contrôles de supervision humaine et d&#x27;escalade</span><div class="mono" style="color:#4B5563;">human_oversight_policy_sha256</div></td><td class="mono" title="sha256:d0912548d661a740a8df3c3bd9cb3d4bb4263bd959bdbd9c92b2aab1ee42b218">sha256:d0912548d661...42b218</td><td class="mono" title="sha256:d0912548d661a740a8df3c3bd9cb3d4bb4263bd959bdbd9c92b2aab1ee42b218">sha256:d0912548d661...42b218</td><td><span class="badge badge-ok">NONE</span><div class="mono" style="margin-top:3px;">UNCHANGED</div></td><td>OSFI E-23 §2.2 (Governance &amp; Accountability)<br>AMF IA (2027-05-01) — Gouvernance et intervention humaine</td></tr></tbody>
+    </table>
+    </section>
+  
+  <section><h2>4. Cryptographic Bundle Verification Receipt / Reçu de vérification cryptographique</h2>
+    <div class="panel">
+      <dl>
+        <dt>Bundle Schema &amp; Seal</dt><dd><span class="mono">keyledge-bundle/1</span> &middot; <span class="badge badge-ok">VERIFIED PASS (EXIT 0)</span> (14/14 offline checks)</dd>
+        <dt>merkle_tree_size</dt><dd class="mono">4 (leaf_count / event_count committed in signed manifest)</dd>
+        <dt>merkle_root (RFC 6962)</dt><dd class="mono">996e0271cb1d79fc8aaad4f6fbffd964079e7f693c6297097c72df87c04984f4</dd>
+        <dt>manifest.json SHA-256</dt><dd class="mono">98192ded5f10a498f12fb78a64841f08e59de649209a6e0cfcd1c6f5e81b0e8c</dd>
+        <dt>bundle.zip SHA-256</dt><dd class="mono">179c1582ee14fd146fe39ea8e63d1d02129f647d74ce51acfc376dde52a1960c</dd>
+        <dt>Chain Head Hash</dt><dd class="mono">d9e3d27e0f0b5ff41dc42fec1456c2648fd15a809a0fe9a1cc85a49e3143e722</dd>
+        <dt>Final State Digest</dt><dd class="mono">f0a635bb6f6aeba868d8204b22d7313ecbc52833b83cce6c1a278e983b27368b</dd>
+        <dt>Ed25519 Signing Key</dt><dd><span class="mono">keyledge-supplier-ed25519-01</span> (pinned supplier key) &middot; pubkey SHA-256: <span class="mono">21fe31dfa154a261626bf854046fd2271b7bed4b6abe45aa58877ef47f9721b9</span></dd>
+      </dl>
+      <pre># Air-gapped offline verification (0 network calls, EXIT 0)
+keyledge-verify verify ./bundle.zip --ed25519-pubkey-file ./signing-public-key.pub
+python -m keyledge_verify verify ./bundle --ed25519-pubkey-file ./signing-public-key.pub
+# .NET 10 offline verification
+keyledge-verify verify ./bundle --ed25519-pubkey-file ./signing-public-key.pub</pre>
+    </div>
+    </section>
+  <section><h2>5. Zero-Egress Attestation & Institution Sign-Off / Attestation zéro fuite et approbation institutionnelle</h2>
+    <div class="panel">
+      <dl>
+        <dt>Architecture</dt><dd>Hash-only cryptographic ledger + customer-controlled WORM (<span class="mono">azure-blob-immutable</span>); zero customer plaintext prompts, source code, or PII persisted.</dd>
+        <dt>Egress Audit Verdict</dt><dd><span class="badge badge-ok">ZERO-EGRESS VERIFIED</span> &middot; Envelopes audited: 4 &middot; Plaintext leaks: 0 &middot; Bare unsalted hashes: 0 &middot; Disallowed PII keys: 0</dd>
+        <dt>Network Egress</dt><dd>0 plaintext bytes transmitted; 0 outbound network calls; 0 external URLs, scripts, fonts, or images embedded.</dd>
+      </dl>
+      <h3><span class="badge badge-navy">INSTITUTION_OWNED</span> Institution Governance Sign-Off / Bloc d'approbation de l'institution financière</h3>
+      <div class="signoff-grid">
+        <div class="signoff-cell">
+          <div class="signoff-label">VP Model Risk / Dirigeant principal imputable</div>
+          <div class="signoff-line">INSTITUTION_OWNED — Name / Role / OIDC Commit</div>
+        </div>
+        <div class="signoff-cell">
+          <div class="signoff-label">Approval Signature / JWS Digest</div>
+          <div class="signoff-line">OIDC JWS / approval_jws_sha256</div>
+        </div>
+        <div class="signoff-cell">
+          <div class="signoff-label">Review Decision &amp; Date (UTC)</div>
+          <div class="signoff-line">Approved / Deferred / Rejected &middot; YYYY-MM-DD</div>
+        </div>
+      </div>
+    </div>
+    </section>
+  <div class="legal-footer"><p><strong>[EN]</strong> TECHNICAL EVIDENCE ONLY — NOT LEGAL ADVICE, AUDIT OPINION, OR REGULATORY CERTIFICATION. Keyledge (a product of Systemica) generates deterministic technical release-change records, schema-aligned metadata inventories, and cryptographically verifiable offline evidence bundles (keyledge-bundle/1) strictly from hash commitments and manifests supplied by Customer. Systemica does not provide legal, regulatory, compliance, or accounting advice; does not perform an independent financial, SOC 2, or model-risk audit; and does not certify or guarantee compliance with OSFI Guideline E-23, OSFI Guidelines B-10/B-13, Quebec AMF Third-Party Risk Management or AI Guidelines, Quebec Law 25, FINRA rules, or any other statute or supervisory expectation. Model identification, inherent risk ratings, validation adequacy, regulatory notifications, and governance accountability remain exclusively the responsibility of Customer and its regulated institution clients. Keyledge processes zero Customer plaintext prompts, source code, or personal information during local CLI execution. Limitation of liability is strictly capped at fees paid by Customer to Systemica in the preceding twelve (12) months.</p><p><strong>[FR]</strong> PREUVE TECHNIQUE UNIQUEMENT — NE CONSTITUE PAS UN AVIS JURIDIQUE, UN AUDIT NI UNE CERTIFICATION RÉGLEMENTAIRE. Keyledge (un produit de Systemica) produit de façon déterministe des relevés techniques de changements de version, des inventaires de métadonnées structurés et des trousses de preuve vérifiables hors ligne (keyledge-bundle/1) exclusivement à partir des empreintes cryptographiques et manifestes fournis par le Client. Systemica ne fournit aucun avis juridique, réglementaire ou comptable, n'effectue aucun audit indépendant (ni rapport SOC 2) et ne certifie ni ne garantit la conformité à la ligne directrice E-23 du BSIF (OSFI), aux lignes directrices B-10/B-13 du BSIF, aux lignes directrices de l'Autorité des marchés financiers (AMF) sur la gestion des risques liés aux tiers ou sur l'IA, à la Loi 25 du Québec, aux règles de la FINRA ni à toute autre exigence réglementaire. L'identification des modèles, l'évaluation du risque inhérent, la validation indépendante et la gouvernance demeurent entièrement sous la responsabilité du Client et de ses institutions financières clientes. L'exécution locale de l'outil CLI ne transmet aucun texte en clair, code source ni renseignement personnel hors de l'infrastructure du Client.</p></div>
+  <footer>
+    <div>Keyledge (Systemica) Offline Release-Evidence Compiler &middot; Zero-Egress &middot; Zero-PII</div>
+    <div class="mono">manifest_sha256:98192ded5f10a498f12fb78a... &middot; tree_size:4</div>
+  </footer>
+</div>
+</body>
+</html>

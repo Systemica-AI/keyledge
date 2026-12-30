@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
+    <EnableAotAnalyzer>true</EnableAotAnalyzer>
+    <Description>Bounded async ring-buffer edge sealer, customer WORM AES-256-GCM dual-writer, EpochFence evaluator, and release drift classifier for Keyledge.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Keyledge.Wire/Keyledge.Wire.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

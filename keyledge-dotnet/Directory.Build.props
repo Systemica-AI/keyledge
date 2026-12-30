@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Deterministic>true</Deterministic>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Version>1.0.0</Version>
+    <Authors>Systemica</Authors>
+    <Company>Systemica</Company>
+    <Product>Keyledge by Systemica</Product>
+    <Copyright>Copyright 2026 Systemica</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://keyledge.com</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>keyledge;systemica;ed25519;merkle;audit;osfi-e23;amf;zero-egress</PackageTags>
+  </PropertyGroup>
+</Project>

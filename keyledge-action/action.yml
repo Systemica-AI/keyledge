@@ -1,0 +1,91 @@
+name: "Keyledge Supplier Release-Evidence Passport"
+description: "Strictly offline, zero-egress compiler for signed keyledge-bundle/1 attestations, 36-column OSFI E-23/AMF CSV registers, and bilingual EN/FR release change dossiers."
+author: "Keyledge"
+
+inputs:
+  prev-manifest:
+    description: "Path to previous baseline release manifest JSON (keyledge-release-manifest/1)."
+    required: true
+  curr-manifest:
+    description: "Path to candidate current release manifest JSON (keyledge-release-manifest/1)."
+    required: true
+  vendor-profile:
+    description: "Path to zero-PII supplier vendor profile JSON (keyledge-vendor-profile/1)."
+    required: true
+  output-dir:
+    description: "Directory where bundle, CSV register, EN/FR HTML+PDF dossier, and summary JSON are emitted."
+    required: false
+    default: "keyledge-passport-out"
+  signing-key-path:
+    description: "Optional path to supplier Ed25519 private key (PKCS#8 PEM, 32-byte raw, 64-hex, or base64). Ephemeral key generated locally if omitted."
+    required: false
+    default: ""
+  min-readiness-score:
+    description: "Minimum required deterministic Evidence Readiness Score (0-100); exit non-zero if below threshold."
+    required: false
+    default: "0"
+  fail-on-unresolved:
+    description: "Fail the CI step if any Evidence Condition Unresolved flag is present ('true' or 'false')."
+    required: false
+    default: "false"
+  lang:
+    description: "Dossier language mode: bilingual, en, or fr."
+    required: false
+    default: "bilingual"
+  package-source:
+    description: "Local path to keyledge-python package directory or offline .whl archive (zero network egress)."
+    required: false
+    default: "keyledge-python"
+
+outputs:
+  bundle-path:
+    description: "Path to emitted signed keyledge-bundle/1 directory."
+    value: ${{ steps.passport.outputs.bundle-path }}
+  bundle-sha256:
+    description: "SHA-256 hex digest of signed bundle/manifest.json."
+    value: ${{ steps.passport.outputs.bundle-sha256 }}
+  readiness-score:
+    description: "Deterministic 0-100 Evidence Readiness Score."
+    value: ${{ steps.passport.outputs.readiness-score }}
+  drift-level:
+    description: "Classified drift materiality (NONE, MINOR, MATERIAL, CRITICAL)."
+    value: ${{ steps.passport.outputs.drift-level }}
+  unresolved-count:
+    description: "Number of unresolved evidence conditions."
+    value: ${{ steps.passport.outputs.unresolved-count }}
+  csv-path:
+    description: "Path to 36-column OSFI E-23 Appendix 1 / AMF CSV register."
+    value: ${{ steps.passport.outputs.csv-path }}
+  html-path:
+    description: "Path to self-contained bilingual EN/FR Release Change Dossier HTML."
+    value: ${{ steps.passport.outputs.html-path }}
+  pdf-path:
+    description: "Path to offline-generated bilingual EN/FR Release Change Dossier PDF."
+    value: ${{ steps.passport.outputs.pdf-path }}
+  summary-path:
+    description: "Path to deterministic passport-summary.json receipt."
+    value: ${{ steps.passport.outputs.summary-path }}
+  verified:
+    description: "Whether offline cryptographic bundle verification and zero-egress audit passed ('true' or 'false')."
+    value: ${{ steps.passport.outputs.verified }}
+
+runs:
+  using: "composite"
+  steps:
+    - id: passport
+      name: "Run Keyledge Passport offline release-evidence compiler"
+      shell: bash
+      env:
+        KEYLEDGE_PREV_MANIFEST: ${{ inputs.prev-manifest }}
+        KEYLEDGE_CURR_MANIFEST: ${{ inputs.curr-manifest }}
+        KEYLEDGE_VENDOR_PROFILE: ${{ inputs.vendor-profile }}
+        KEYLEDGE_OUTPUT_DIR: ${{ inputs.output-dir }}
+        KEYLEDGE_SIGNING_KEY_PATH: ${{ inputs.signing-key-path }}
+        KEYLEDGE_MIN_READINESS_SCORE: ${{ inputs.min-readiness-score }}
+        KEYLEDGE_FAIL_ON_UNRESOLVED: ${{ inputs.fail-on-unresolved }}
+        KEYLEDGE_LANG: ${{ inputs.lang }}
+        KEYLEDGE_PACKAGE_SOURCE: ${{ inputs.package-source }}
+      run: |
+        set -euo pipefail
+        PYTHON_BIN="$(command -v python3 || command -v python)"
+        "$PYTHON_BIN" "${{ github.action_path }}/scripts/run_passport_action.py"

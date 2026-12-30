@@ -1,0 +1,456 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (Keyledge Release Change Dossier / Dossier de changement de version) /Author (Keyledge \(Systemica\) Supplier Release-Evidence Passport) /Creator (Keyledge Offline Compiler v1.0) /Producer (Keyledge Pure-Python PDF-1.4 Writer) /CreationDate (D:20261220163000Z) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 7917 >>
+stream
+0.11 0.21 0.36 rg
+BT /F2 8 Tf 42 766 Td (KEYLEDGE \(SYSTEMICA\) | SUPPLIER RELEASE-EVIDENCE PASSPORT \(v1.0-OFFLINE\)) Tj ET
+BT /F3 8 Tf 392 766 Td (ID: psp_d9e3d27e0f0b5ff4) Tj ET
+0.11 0.21 0.36 RG 0.8 w
+42 758 m 570 758 l S
+0.11 0.21 0.36 rg
+BT /F2 13.5 Tf 42 742.0 Td (Keyledge Release Change Dossier / Dossier de changement de version) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 9.0 Tf 42 726.5 Td (Boreal Financial AI Technologies Inc. | Boreal Credit Assist | v2.3.0 -> v2.4.0 | CA-FED-QC) Tj ET
+0.11 0.21 0.36 RG 1.2 w
+42 716.5 m 570 716.5 l S
+0.60 0.11 0.11 rg
+BT /F2 8.3 Tf 42.0 703.5 Td (CLASSIFICATION: REVIEW_REQUIRED / RÉVISION REQUISE \(CRITICAL\) | ZERO-EGRESS VERIFIED \(0 plaintext bytes) Tj ET
+BT /F2 8.3 Tf 42.0 692.3 Td (transmitted\) | keyledge-bundle/1 merkle_tree_size=4 merkle_root=996e0271cb1d79fc...) Tj ET
+0.93 0.95 0.97 rg
+42 671.1 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 671.1 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 676.1 Td (1. Executive Summary / Sommaire exécutif) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 657.1 Td (Supplier / Fournisseur:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 657.1 Td (Boreal Financial AI Technologies Inc. \(vnd_boreal_fin_ai\)) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 646.1 Td (Product / Produit:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 646.1 Td (Boreal Credit Assist \(prod_credit_assist\)) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 635.1 Td (Release / Version:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 635.1 Td (rel_credit_assist_v2_3_0 \(v2.3.0\) -> rel_credit_assist_v2_4_0 \(v2.4.0\)) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 624.1 Td (Baseline & Passport:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 624.1 Td (bsl_ca_fi_credit_01 | Passport: psp_boreal_v2_3_0 | Ticket: CHG-2026-0412) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 613.1 Td (Regulatory Calendar:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 613.1 Td (AMF TPRM: 2027-04-01 | OSFI E-23 & AMF AI: 2027-05-01) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 602.1 Td (Drift Verdict:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 602.1 Td (REVIEW_REQUIRED / RÉVISION REQUISE \(CRITICAL\) | 8/12 fields changed) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 591.1 Td (Readiness Score / Indice:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 591.1 Td (35/100 | Unresolved: 4 | Residency: OUTSIDE_ALLOWED_REGIONS) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 580.1 Td (Governance Roles:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 580.1 Td (Owner: VP Model Risk Management | Validation: Independent Model Validation) Tj ET
+BT /F1 8.2 Tf 192 569.1 Td (Group) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 558.1 Td (Summary \(EN\):) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 558.1 Td (Upgrades base model checkpoint, revises underwriting prompt and safety) Tj ET
+BT /F1 8.2 Tf 192 547.1 Td (guardrails, updates sub-processor list, and introduces an unapproved US) Tj ET
+BT /F1 8.2 Tf 192 536.1 Td (failover region pending validation review.) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 525.1 Td (Résumé \(FR\):) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 525.1 Td (Met à niveau le point de contrôle du modèle de base, révise l'invite de) Tj ET
+BT /F1 8.2 Tf 192 514.1 Td (souscription et les garde-fous, met à jour la liste des sous-traitants et) Tj ET
+BT /F1 8.2 Tf 192 503.1 Td (ajoute une région de bascule aux États-Unis en attente de validation.) Tj ET
+0.93 0.95 0.97 rg
+42 484.1 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 484.1 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 489.1 Td (2. Evidence Readiness & Unresolved Conditions / Conditions de preuve non résolues) Tj ET
+0.60 0.11 0.11 rg
+BT /F2 8.5 Tf 42.0 470.1 Td ([EC-01 | CRITICAL | -25 pts] Evidence Condition Unresolved / Condition de preuve non résolue —) Tj ET
+BT /F2 8.5 Tf 42.0 458.9 Td (OSFI E-23 \(2027-05-01\) Principles 3.5-3.6 / AMF IA \(2027-05-01\)) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 445.7 Td (EN: Material Change Pending Independent Validation Signoff — Classifier returned REVIEW_REQUIRED) Tj ET
+BT /F1 8.1 Tf 50.0 434.5 Td (\(GUARDRAIL_POLICY_CHANGED, MODEL_DIGEST_CHANGED, PASSPORT_INVALIDATED, PROCESSING_REGIONS_CHANGED,) Tj ET
+BT /F1 8.1 Tf 50.0 423.3 Td (SUBPROCESSOR_MANIFEST_CHANGED\) without attested independent validation signoff and) Tj ET
+BT /F1 8.1 Tf 50.0 412.1 Td (approval_jws_sha256. Remediation: Obtain 2nd-line Model Risk Management signoff, record) Tj ET
+BT /F1 8.1 Tf 50.0 400.9 Td (approval_jws_sha256, and re-run keyledge-passport diff.) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 387.7 Td (FR : Changement matériel en attente de validation indépendante — Le classificateur a retourné) Tj ET
+BT /F1 8.1 Tf 50.0 376.5 Td (RÉVISION REQUISE \(GUARDRAIL_POLICY_CHANGED, MODEL_DIGEST_CHANGED, PASSPORT_INVALIDATED,) Tj ET
+BT /F1 8.1 Tf 50.0 365.3 Td (PROCESSING_REGIONS_CHANGED, SUBPROCESSOR_MANIFEST_CHANGED\) sans signature de validation) Tj ET
+BT /F1 8.1 Tf 50.0 354.1 Td (indépendante ni empreinte approval_jws_sha256. Remédiation : Obtenir l'approbation de la gestion) Tj ET
+BT /F1 8.1 Tf 50.0 342.9 Td (des risques de modèle \(2e ligne\), consigner approval_jws_sha256 et relancer keyledge-passport) Tj ET
+BT /F1 8.1 Tf 50.0 331.7 Td (diff.) Tj ET
+0.80 0.84 0.88 RG 0.4 w
+42 318.5 m 570 318.5 l S
+0.60 0.11 0.11 rg
+BT /F2 8.5 Tf 42.0 311.5 Td ([EC-02 | CRITICAL | -20 pts] Evidence Condition Unresolved / Condition de preuve non résolue —) Tj ET
+BT /F2 8.5 Tf 42.0 300.3 Td (OSFI B-10 / AMF TPRM \(2027-04-01\) / Quebec Law 25) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 287.1 Td (EN: Processing Regions Outside Approved Residency Perimeter — Candidate release declares region\(s\)) Tj ET
+BT /F1 8.1 Tf 50.0 275.9 Td ([us-east-1] outside allowed perimeter [ca-azure-central, ca-gcp-montreal]. Remediation: Remove) Tj ET
+BT /F1 8.1 Tf 50.0 264.7 Td (non-approved regions from deployment configuration or execute formal cross-border) Tj ET
+BT /F1 8.1 Tf 50.0 253.5 Td (privacy/residency transfer assessment before promotion.) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 240.3 Td (FR : Régions de traitement hors du périmètre de résidence autorisé — La version candidate déclare) Tj ET
+BT /F1 8.1 Tf 50.0 229.1 Td (la ou les régions [us-east-1] hors du périmètre autorisé [ca-azure-central, ca-gcp-montreal].) Tj ET
+BT /F1 8.1 Tf 50.0 217.9 Td (Remédiation : Retirer les régions non autorisées de la configuration ou effectuer une évaluation) Tj ET
+BT /F1 8.1 Tf 50.0 206.7 Td (des facteurs relatifs à la vie privée \(EFVP\) avant la mise en production.) Tj ET
+0.80 0.84 0.88 RG 0.4 w
+42 193.5 m 570 193.5 l S
+0.60 0.11 0.11 rg
+BT /F2 8.5 Tf 42.0 186.5 Td ([EC-06 | HIGH | -10 pts] Evidence Condition Unresolved / Condition de preuve non résolue — OSFI) Tj ET
+BT /F2 8.5 Tf 42.0 175.3 Td (B-10 / AMF TPRM \(2027-04-01\)) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 162.1 Td (EN: Third-Party Sub-Processor or Tool Surface Drift Unreviewed — Sub-processor or tool manifest) Tj ET
+BT /F1 8.1 Tf 50.0 150.9 Td (digest changed without independent third-party risk signoff. Remediation: Complete OSFI B-10 / AMF) Tj ET
+BT /F1 8.1 Tf 50.0 139.7 Td (TPRM \(2027-04-01\) third-party due diligence for the updated sub-processor or tool manifest.) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 126.5 Td (FR : Dérive des sous-traitants tiers ou de la surface d'outils non révisée — L'empreinte du) Tj ET
+BT /F1 8.1 Tf 50.0 115.3 Td (manifeste des sous-traitants ou des outils a changé sans approbation indépendante du risque tiers.) Tj ET
+BT /F1 8.1 Tf 50.0 104.1 Td (Remédiation : Effectuer la diligence raisonnable tiers \(BSIF B-10 / AMF TPRM 2027-04-01\) pour le) Tj ET
+BT /F1 8.1 Tf 50.0 92.9 Td (manifeste de sous-traitants ou d'outils mis à jour.) Tj ET
+0.80 0.84 0.88 RG 0.4 w
+42 79.7 m 570 79.7 l S
+0.75 0.79 0.85 RG 0.5 w
+42 44 m 570 44 l S
+0.29 0.33 0.39 rg
+BT /F1 7.6 Tf 42 32 Td (Keyledge \(Systemica\) Offline Dossier | Zero-Egress | UTC 2026-12-20T16:30:00Z | Technical evidence only) Tj ET
+BT /F1 7.6 Tf 516 32 Td (Page 1 / 4) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1634 >>
+stream
+0.11 0.21 0.36 rg
+BT /F2 8 Tf 42 766 Td (KEYLEDGE \(SYSTEMICA\) | SUPPLIER RELEASE-EVIDENCE PASSPORT \(v1.0-OFFLINE\)) Tj ET
+BT /F3 8 Tf 392 766 Td (ID: psp_d9e3d27e0f0b5ff4) Tj ET
+0.11 0.21 0.36 RG 0.8 w
+42 758 m 570 758 l S
+0.60 0.11 0.11 rg
+BT /F2 8.5 Tf 42.0 742.0 Td ([EC-09 | HIGH | -10 pts] Evidence Condition Unresolved / Condition de preuve non résolue —) Tj ET
+BT /F2 8.5 Tf 42.0 730.8 Td (Keyledge Passport Continuity / OSFI E-23) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 717.6 Td (EN: Prior Baseline Passport Invalidated Without Re-Attestation — Candidate release invalidates) Tj ET
+BT /F1 8.1 Tf 50.0 706.4 Td (baseline passport 'psp_boreal_v2_3_0' with no replacement approval_jws_sha256. Remediation: Issue) Tj ET
+BT /F1 8.1 Tf 50.0 695.2 Td (a re-validated baseline passport after MRM review and bind the replacement approval_jws_sha256.) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.1 Tf 50.0 682.0 Td (FR : Passeport de référence antérieur invalidé sans réattestation — La version candidate invalide) Tj ET
+BT /F1 8.1 Tf 50.0 670.8 Td (le passeport de référence 'psp_boreal_v2_3_0' sans empreinte d'approbation de remplacement.) Tj ET
+BT /F1 8.1 Tf 50.0 659.6 Td (Remédiation : Émettre un passeport de référence revalidé après revue MRM et lier l'empreinte) Tj ET
+BT /F1 8.1 Tf 50.0 648.4 Td (approval_jws_sha256 correspondante.) Tj ET
+0.80 0.84 0.88 RG 0.4 w
+42 635.2 m 570 635.2 l S
+0.75 0.79 0.85 RG 0.5 w
+42 44 m 570 44 l S
+0.29 0.33 0.39 rg
+BT /F1 7.6 Tf 42 32 Td (Keyledge \(Systemica\) Offline Dossier | Zero-Egress | UTC 2026-12-20T16:30:00Z | Technical evidence only) Tj ET
+BT /F1 7.6 Tf 516 32 Td (Page 2 / 4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7167 >>
+stream
+0.11 0.21 0.36 rg
+BT /F2 8 Tf 42 766 Td (KEYLEDGE \(SYSTEMICA\) | SUPPLIER RELEASE-EVIDENCE PASSPORT \(v1.0-OFFLINE\)) Tj ET
+BT /F3 8 Tf 392 766 Td (ID: psp_d9e3d27e0f0b5ff4) Tj ET
+0.11 0.21 0.36 RG 0.8 w
+42 758 m 570 758 l S
+0.93 0.95 0.97 rg
+42 734.0 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 734.0 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 739.0 Td (3. 12-Field OSFI E-23 / AMF Drift Matrix / Matrice de dérive à 12 champs \(BSIF E-23 / AMF\)) Tj ET
+0.60 0.11 0.11 rg
+BT /F2 8.2 Tf 42.0 720.0 Td (01. Base Model / Weights Checkpoint Digest / Empreinte du modèle de base et des poids [CRITICAL) Tj ET
+BT /F2 8.2 Tf 42.0 709.7 Td (\(MODEL_DIGEST_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 697.4 Td (field=model_digest | prev=sha256:d7de9bcb4cfd..82c95f | curr=sha256:310ca6e87463..573f65) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 685.6 Td (OSFI E-23 \(2027-05-01\) Principles 3.5-3.6 \(Zero-Grace Vendor Change\) | AMF IA \(2027-05-01\) —) Tj ET
+BT /F1 7.5 Tf 50.0 676.0 Td (Inventaire et changements matériels) Tj ET
+0.57 0.25 0.05 rg
+BT /F2 8.2 Tf 42.0 664.4 Td (02. System Prompt / Policy Template Digest / Empreinte de l'invite système et des directives) Tj ET
+BT /F2 8.2 Tf 42.0 654.1 Td ([MATERIAL \(BASELINE_PROMPT_CHANGED_WITH_EVAL\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 641.8 Td (field=prompt_digest | prev=sha256:807a8fb23de2..3c11f6 | curr=sha256:e20d2b5c2e0e..ef0a61) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 630.0 Td (OSFI E-23 \(2027-05-01\) §3.2 \(Model Configuration & Logic\) | AMF IA \(2027-05-01\) — Cohérence des) Tj ET
+BT /F1 7.5 Tf 50.0 620.4 Td (directives et logique) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 8.2 Tf 42.0 608.8 Td (03. Tool / Function-Calling Surface Manifest / Manifeste des outils et permissions d'exécution) Tj ET
+BT /F2 8.2 Tf 42.0 598.5 Td ([UNCHANGED \(NONE\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 586.2 Td (field=tool_manifest_sha256 | prev=sha256:46b4f3669d28..0ff789 | curr=sha256:46b4f3669d28..0ff789) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 574.4 Td (OSFI E-23 & Agentic Controls / FINRA F1-F2 Boundary Review | AMF TPRM \(2027-04-01\) & IA — Permissions) Tj ET
+BT /F1 7.5 Tf 50.0 564.8 Td (des outils) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 8.2 Tf 42.0 553.2 Td (04. Retrieval / Index Corpus Digest / Empreinte du corpus de récupération \(RAG\) [UNCHANGED \(NONE\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 540.9 Td (field=retrieval_corpus_sha256 | prev=sha256:64566b3417f6..da88cd |) Tj ET
+BT /F3 7.5 Tf 50.0 531.1 Td (curr=sha256:64566b3417f6..da88cd) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 519.3 Td (OSFI E-23 §3.1 \(Data Inputs & Provenance\) | AMF IA \(2027-05-01\) — Qualité et traçabilité des données) Tj ET
+0.60 0.11 0.11 rg
+BT /F2 8.2 Tf 42.0 507.7 Td (05. Guardrail / Safety Policy Digest / Empreinte de la politique de garde-fous et sécurité [CRITICAL) Tj ET
+BT /F2 8.2 Tf 42.0 497.4 Td (\(GUARDRAIL_POLICY_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 485.1 Td (field=guardrail_policy_sha256 | prev=sha256:3733db8942a8..751c72 |) Tj ET
+BT /F3 7.5 Tf 50.0 475.3 Td (curr=sha256:d15d6ef66a5b..009b4b) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 463.5 Td (OSFI E-23 §3.3 \(Controls & Limitations\) | AMF IA \(2027-05-01\) — Maîtrise des risques et limites) Tj ET
+BT /F1 7.5 Tf 50.0 453.9 Td (d'usage) Tj ET
+0.57 0.25 0.05 rg
+BT /F2 8.2 Tf 42.0 442.3 Td (06. Evaluation & Benchmark Report Digest / Empreinte du rapport d'évaluation et bancs d'essai [MINOR) Tj ET
+BT /F2 8.2 Tf 42.0 432.0 Td (\(BASELINE_EVAL_UPDATED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 419.7 Td (field=eval_report_sha256 | prev=sha256:00007fae4290..19d8ff | curr=sha256:9fa1a41048a9..8bb936) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 407.9 Td (OSFI E-23 §3.3 \(Independent Validation & Testing\) | AMF IA \(2027-05-01\) — Validation indépendante et) Tj ET
+BT /F1 7.5 Tf 50.0 398.3 Td (performance) Tj ET
+0.57 0.25 0.05 rg
+BT /F2 8.2 Tf 42.0 386.7 Td (07. CycloneDX SBOM & Dependency Digest / Nomenclature logicielle CycloneDX \(SBOM\) [MINOR) Tj ET
+BT /F2 8.2 Tf 42.0 376.4 Td (\(BASELINE_SBOM_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 364.1 Td (field=sbom_cyclonedx_sha256 | prev=sha256:e23dc9eafa6c..40578a | curr=sha256:927c5e8763a2..c103d2) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 352.3 Td (OSFI B-10 & B-13 \(Technology & Supply Chain\) | AMF TPRM \(2027-04-01\) — Chaîne d'approvisionnement) Tj ET
+BT /F1 7.5 Tf 50.0 342.7 Td (logicielle) Tj ET
+0.57 0.25 0.05 rg
+BT /F2 8.2 Tf 42.0 331.1 Td (08. Inference Runtime & Decoding Parameters / Environnement d'inférence et paramètres de décodage) Tj ET
+BT /F2 8.2 Tf 42.0 320.8 Td ([MATERIAL \(BASELINE_INFERENCE_RUNTIME_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 308.5 Td (field=inference_runtime_digest | prev=sha256:c6866572ef07..68bffe |) Tj ET
+BT /F3 7.5 Tf 50.0 298.7 Td (curr=sha256:9f8f8c3e75c7..b32380) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 286.9 Td (OSFI E-23 §3.2 \(Implementation & Execution\) | AMF IA \(2027-05-01\) — Intégrité d'implantation en) Tj ET
+BT /F1 7.5 Tf 50.0 277.3 Td (production) Tj ET
+0.60 0.11 0.11 rg
+BT /F2 8.2 Tf 42.0 265.7 Td (09. Data Residency & Processing Regions / Résidence des données et régions de traitement [CRITICAL) Tj ET
+BT /F2 8.2 Tf 42.0 255.4 Td (\(PROCESSING_REGIONS_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 243.1 Td (field=processing_regions | prev=ca-azure-central, ca-gcp-montreal | curr=ca-azure-central,) Tj ET
+BT /F3 7.5 Tf 50.0 233.3 Td (ca-gcp-montreal, us-east-1) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 221.5 Td (OSFI B-10 \(Location of Data & Cross-Border Risk\) | AMF TPRM \(2027-04-01\) & Loi 25 Québec — Transfert) Tj ET
+BT /F1 7.5 Tf 50.0 211.9 Td (hors Québec \(EFVP\)) Tj ET
+0.60 0.11 0.11 rg
+BT /F2 8.2 Tf 42.0 200.3 Td (10. Third-Party Sub-Processors Manifest / Manifeste des sous-traitants tiers [CRITICAL) Tj ET
+BT /F2 8.2 Tf 42.0 190.0 Td (\(SUBPROCESSOR_MANIFEST_CHANGED\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 177.7 Td (field=subprocessor_manifest_sha256 | prev=sha256:62cf7c34adc2..0a4a45 |) Tj ET
+BT /F3 7.5 Tf 50.0 167.9 Td (curr=sha256:3a4c1afe72be..946d40) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 156.1 Td (OSFI B-10 \(Subcontracting & Fourth-Party Risk\) | AMF TPRM \(2027-04-01\) — Impartition et chaîne de) Tj ET
+BT /F1 7.5 Tf 50.0 146.5 Td (sous-traitance) Tj ET
+0.07 0.09 0.15 rg
+BT /F2 8.2 Tf 42.0 134.9 Td (11. Rollback / Kill-Switch Containment Posture / Posture de retour arrière et d'arrêt d'urgence) Tj ET
+BT /F2 8.2 Tf 42.0 124.6 Td ([UNCHANGED \(NONE\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 112.3 Td (field=rollback_posture_sha256 | prev=sha256:c845f7592ca9..43617a |) Tj ET
+BT /F3 7.5 Tf 50.0 102.5 Td (curr=sha256:c845f7592ca9..43617a) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 90.7 Td (OSFI E-23 & E-21 \(Operational Resilience\) | AMF TPRM \(2027-04-01\) — Continuité opérationnelle et) Tj ET
+BT /F1 7.5 Tf 50.0 81.1 Td (confinement) Tj ET
+0.75 0.79 0.85 RG 0.5 w
+42 44 m 570 44 l S
+0.29 0.33 0.39 rg
+BT /F1 7.6 Tf 42 32 Td (Keyledge \(Systemica\) Offline Dossier | Zero-Egress | UTC 2026-12-20T16:30:00Z | Technical evidence only) Tj ET
+BT /F1 7.6 Tf 516 32 Td (Page 3 / 4) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 8161 >>
+stream
+0.11 0.21 0.36 rg
+BT /F2 8 Tf 42 766 Td (KEYLEDGE \(SYSTEMICA\) | SUPPLIER RELEASE-EVIDENCE PASSPORT \(v1.0-OFFLINE\)) Tj ET
+BT /F3 8 Tf 392 766 Td (ID: psp_d9e3d27e0f0b5ff4) Tj ET
+0.11 0.21 0.36 RG 0.8 w
+42 758 m 570 758 l S
+0.07 0.09 0.15 rg
+BT /F2 8.2 Tf 42.0 742.0 Td (12. Human-Oversight & Escalation Controls / Contrôles de supervision humaine et d'escalade) Tj ET
+BT /F2 8.2 Tf 42.0 731.7 Td ([UNCHANGED \(NONE\)]) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 7.5 Tf 50.0 719.4 Td (field=human_oversight_policy_sha256 | prev=sha256:d0912548d661..42b218 |) Tj ET
+BT /F3 7.5 Tf 50.0 709.6 Td (curr=sha256:d0912548d661..42b218) Tj ET
+0.29 0.33 0.39 rg
+BT /F1 7.5 Tf 50.0 697.8 Td (OSFI E-23 §2.2 \(Governance & Accountability\) | AMF IA \(2027-05-01\) — Gouvernance et intervention) Tj ET
+BT /F1 7.5 Tf 50.0 688.2 Td (humaine) Tj ET
+0.93 0.95 0.97 rg
+42 668.6 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 668.6 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 673.6 Td (4. Cryptographic Bundle Verification Receipt / Reçu de vérification cryptographique) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 654.6 Td (Bundle Schema & Verdict:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 654.6 Td (keyledge-bundle/1 | PASS \(EXIT 0\) \(14/14 checks\)) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 643.6 Td (merkle_tree_size:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 643.6 Td (4 \(committed leaf_count / event_count\)) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 632.6 Td (merkle_root \(RFC 6962\):) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 632.6 Td (996e0271cb1d79fc8aaad4f6fbffd964079e7f693c6297097c72df87c04984f4) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 621.6 Td (manifest.json SHA-256:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 621.6 Td (98192ded5f10a498f12fb78a64841f08e59de649209a6e0cfcd1c6f5e81b0e8c) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 610.6 Td (bundle.zip SHA-256:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 610.6 Td (179c1582ee14fd146fe39ea8e63d1d02129f647d74ce51acfc376dde52a1960c) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 599.6 Td (Chain Head Hash:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 599.6 Td (d9e3d27e0f0b5ff41dc42fec1456c2648fd15a809a0fe9a1cc85a49e3143e722) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 588.6 Td (Final State Digest:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 588.6 Td (f0a635bb6f6aeba868d8204b22d7313ecbc52833b83cce6c1a278e983b27368b) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 577.6 Td (Ed25519 Key Fingerprint:) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 577.6 Td (keyledge-supplier-ed25519-01 \(pinned\) |) Tj ET
+BT /F3 8.2 Tf 192 566.6 Td (21fe31dfa154a261626bf854046fd2271b7bed4b6abe45aa58877ef47f9721b9) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 555.6 Td (Offline Verify \(ZIP\):) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 555.6 Td (keyledge-verify verify ./bundle.zip --ed25519-pubkey-file) Tj ET
+BT /F3 8.2 Tf 192 544.6 Td (./signing-public-key.pub) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 533.6 Td (Offline Verify \(Dir\):) Tj ET
+0.07 0.09 0.15 rg
+BT /F3 8.2 Tf 192 533.6 Td (python -m keyledge_verify verify ./bundle --ed25519-pubkey-file) Tj ET
+BT /F3 8.2 Tf 192 522.6 Td (./signing-public-key.pub) Tj ET
+0.93 0.95 0.97 rg
+42 503.6 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 503.6 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 508.6 Td (5. Zero-Egress Attestation & Institution Sign-Off / Attestation zéro fuite et approbation) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 489.6 Td (Custody Architecture:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 489.6 Td (Hash-only ledger + customer WORM \(azure-blob-immutable\); zero customer PII) Tj ET
+BT /F1 8.2 Tf 192 478.6 Td (stored.) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 467.6 Td (Egress Audit:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 467.6 Td (ok=True | envelopes=4 | plaintext_leaks=0 | bare_unsalted=0 |) Tj ET
+BT /F1 8.2 Tf 192 456.6 Td (disallowed_keys=0) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 445.6 Td (Network Egress:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 445.6 Td (0 plaintext bytes transmitted; 0 outbound network calls; 0 external URLs) Tj ET
+BT /F1 8.2 Tf 192 434.6 Td (embedded.) Tj ET
+0.11 0.21 0.36 rg
+BT /F2 8.4 Tf 46 423.6 Td (INSTITUTION_OWNED:) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 8.2 Tf 192 423.6 Td (VP Model Risk / Dirigeant principal imputable — OIDC JWS / Date:) Tj ET
+BT /F1 8.2 Tf 192 412.6 Td (____________________) Tj ET
+0.93 0.95 0.97 rg
+42 393.6 528 17 re f
+0.11 0.21 0.36 RG 0.6 w
+42 393.6 528 17 re S
+0.11 0.21 0.36 rg
+BT /F2 9.8 Tf 48 398.6 Td (6. Mandatory Non-Certification Notice / Clause obligatoire de non-certification) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 7.8 Tf 42.0 379.6 Td ([EN] TECHNICAL EVIDENCE ONLY — NOT LEGAL ADVICE, AUDIT OPINION, OR REGULATORY CERTIFICATION. Keyledge \(a) Tj ET
+BT /F1 7.8 Tf 42.0 369.4 Td (product of Systemica\) generates deterministic technical release-change records, schema-aligned metadata) Tj ET
+BT /F1 7.8 Tf 42.0 359.2 Td (inventories, and cryptographically verifiable offline evidence bundles \(keyledge-bundle/1\) strictly from) Tj ET
+BT /F1 7.8 Tf 42.0 349.0 Td (hash commitments and manifests supplied by Customer. Systemica does not provide legal, regulatory,) Tj ET
+BT /F1 7.8 Tf 42.0 338.8 Td (compliance, or accounting advice; does not perform an independent financial, SOC 2, or model-risk audit;) Tj ET
+BT /F1 7.8 Tf 42.0 328.6 Td (and does not certify or guarantee compliance with OSFI Guideline E-23, OSFI Guidelines B-10/B-13, Quebec) Tj ET
+BT /F1 7.8 Tf 42.0 318.4 Td (AMF Third-Party Risk Management or AI Guidelines, Quebec Law 25, FINRA rules, or any other statute or) Tj ET
+BT /F1 7.8 Tf 42.0 308.2 Td (supervisory expectation. Model identification, inherent risk ratings, validation adequacy, regulatory) Tj ET
+BT /F1 7.8 Tf 42.0 298.0 Td (notifications, and governance accountability remain exclusively the responsibility of Customer and its) Tj ET
+BT /F1 7.8 Tf 42.0 287.8 Td (regulated institution clients. Keyledge processes zero Customer plaintext prompts, source code, or) Tj ET
+BT /F1 7.8 Tf 42.0 277.6 Td (personal information during local CLI execution. Limitation of liability is strictly capped at fees paid) Tj ET
+BT /F1 7.8 Tf 42.0 267.4 Td (by Customer to Systemica in the preceding twelve \(12\) months.) Tj ET
+0.07 0.09 0.15 rg
+BT /F1 7.8 Tf 42.0 255.2 Td ([FR] PREUVE TECHNIQUE UNIQUEMENT — NE CONSTITUE PAS UN AVIS JURIDIQUE, UN AUDIT NI UNE CERTIFICATION) Tj ET
+BT /F1 7.8 Tf 42.0 245.0 Td (RÉGLEMENTAIRE. Keyledge \(un produit de Systemica\) produit de façon déterministe des relevés techniques) Tj ET
+BT /F1 7.8 Tf 42.0 234.8 Td (de changements de version, des inventaires de métadonnées structurés et des trousses de preuve) Tj ET
+BT /F1 7.8 Tf 42.0 224.6 Td (vérifiables hors ligne \(keyledge-bundle/1\) exclusivement à partir des empreintes cryptographiques et) Tj ET
+BT /F1 7.8 Tf 42.0 214.4 Td (manifestes fournis par le Client. Systemica ne fournit aucun avis juridique, réglementaire ou comptable,) Tj ET
+BT /F1 7.8 Tf 42.0 204.2 Td (n'effectue aucun audit indépendant \(ni rapport SOC 2\) et ne certifie ni ne garantit la conformité à la) Tj ET
+BT /F1 7.8 Tf 42.0 194.0 Td (ligne directrice E-23 du BSIF \(OSFI\), aux lignes directrices B-10/B-13 du BSIF, aux lignes directrices) Tj ET
+BT /F1 7.8 Tf 42.0 183.8 Td (de l'Autorité des marchés financiers \(AMF\) sur la gestion des risques liés aux tiers ou sur l'IA, à la) Tj ET
+BT /F1 7.8 Tf 42.0 173.6 Td (Loi 25 du Québec, aux règles de la FINRA ni à toute autre exigence réglementaire. L'identification des) Tj ET
+BT /F1 7.8 Tf 42.0 163.4 Td (modèles, l'évaluation du risque inhérent, la validation indépendante et la gouvernance demeurent) Tj ET
+BT /F1 7.8 Tf 42.0 153.2 Td (entièrement sous la responsabilité du Client et de ses institutions financières clientes. L'exécution) Tj ET
+BT /F1 7.8 Tf 42.0 143.0 Td (locale de l'outil CLI ne transmet aucun texte en clair, code source ni renseignement personnel hors de) Tj ET
+BT /F1 7.8 Tf 42.0 132.8 Td (l'infrastructure du Client.) Tj ET
+0.75 0.79 0.85 RG 0.5 w
+42 44 m 570 44 l S
+0.29 0.33 0.39 rg
+BT /F1 7.6 Tf 42 32 Td (Keyledge \(Systemica\) Offline Dossier | Zero-Egress | UTC 2026-12-20T16:30:00Z | Technical evidence only) Tj ET
+BT /F1 7.6 Tf 516 32 Td (Page 4 / 4) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000141 00000 n 
+0000000238 00000 n 
+0000000340 00000 n 
+0000000435 00000 n 
+0000000724 00000 n 
+0000000870 00000 n 
+0000008838 00000 n 
+0000008985 00000 n 
+0000010671 00000 n 
+0000010819 00000 n 
+0000018038 00000 n 
+0000018186 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 6 0 R >>
+startxref
+26399
+%%EOF

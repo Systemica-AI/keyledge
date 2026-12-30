@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>keyledge-verify</AssemblyName>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
+    <EnableAotAnalyzer>true</EnableAotAnalyzer>
+    <Description>Offline CLI tool (keyledge-verify) for verifying, replaying, and explaining keyledge-bundle/1 evidence bundles.</Description>
+    <PackageId>Keyledge.Verify.Cli</PackageId>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>keyledge-verify</ToolCommandName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Net.Http" />
+    <ProjectReference Include="../Keyledge.Verifier/Keyledge.Verifier.csproj" />
+    <ProjectReference Include="../Keyledge.Wire/Keyledge.Wire.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

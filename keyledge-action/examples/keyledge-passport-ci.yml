@@ -1,0 +1,38 @@
+name: Keyledge Release-Evidence Passport (Offline CI)
+
+on:
+  pull_request:
+    paths:
+      - "releases/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile and self-verify release evidence dossier (zero egress)
+        id: keyledge
+        uses: ./keyledge-action
+        with:
+          prev-manifest: releases/r_prev.json
+          curr-manifest: releases/r_curr.json
+          vendor-profile: releases/vendor-profile.json
+          output-dir: build/keyledge-passport
+          min-readiness-score: "70"
+          fail-on-unresolved: "false"
+          lang: bilingual
+          package-source: keyledge-python
+
+      - name: Upload signed bundle and bilingual EN/FR dossier
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keyledge-release-evidence-${{ steps.keyledge.outputs.bundle-sha256 }}
+          path: build/keyledge-passport
+          retention-days: 90

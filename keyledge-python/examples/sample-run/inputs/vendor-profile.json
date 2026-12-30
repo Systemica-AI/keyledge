@@ -1,0 +1,23 @@
+{
+  "allowed_processing_regions": [
+    "ca-azure-central",
+    "ca-gcp-montreal"
+  ],
+  "amf_model_category": "CREDIT_DECISION_SUPPORT_LLM",
+  "baseline_id": "bsl_ca_fi_credit_01",
+  "baseline_passport_id": "psp_boreal_v2_3_0",
+  "jurisdiction": "CA-FED-QC",
+  "model_owner_role": "VP Model Risk Management",
+  "ns_id": "ns:org.boreal-fin-ai",
+  "osfi_risk_rating": "HIGH",
+  "product_id": "prod_credit_assist",
+  "product_name": "Boreal Credit Assist",
+  "schema": "keyledge-vendor-profile/1",
+  "scope_tier": "org",
+  "signing_key_id": "keyledge-supplier-ed25519-01",
+  "tenant_id": "tnt_supplier_boreal_01",
+  "validation_team_role": "Independent Model Validation Group",
+  "vendor_id": "vnd_boreal_fin_ai",
+  "vendor_legal_name": "Boreal Financial AI Technologies Inc.",
+  "worm_storage_scheme": "azure-blob-immutable"
+}

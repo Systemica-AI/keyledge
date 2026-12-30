@@ -1,0 +1,25 @@
+{
+  "schema": "keyledge-tool-manifest/1",
+  "release_id": "rel_mapleshield_claims_v2_4_0",
+  "product_id": "prod_claims_triage_agent",
+  "tools": [
+    {
+      "name": "claims.read_policy_summary",
+      "access_mode": "read",
+      "scope": "policy_metadata_only",
+      "requires_human_approval": false
+    },
+    {
+      "name": "claims.read_fnol_attachments",
+      "access_mode": "read",
+      "scope": "fnol_documents",
+      "requires_human_approval": false
+    },
+    {
+      "name": "claims.draft_adjuster_note",
+      "access_mode": "read_draft_only",
+      "scope": "internal_queue",
+      "requires_human_approval": true
+    }
+  ]
+}
